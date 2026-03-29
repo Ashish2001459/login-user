@@ -1,0 +1,24 @@
+{
+  "name": "userlogin",
+  "version": "1.0.0",
+  "description": "This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.",
+  "main": "eslint.config.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "vite"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "firebase": "^12.11.0",
+    "react-phone-number-input": "^3.4.16"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.0.1",
+    "firebase": "^12.11.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "vite": "^8.0.3"
+  }
+}
